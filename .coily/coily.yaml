@@ -1,0 +1,45 @@
+# Per-repo command allowlist for eco-replay. Coily is the canonical entry
+# point for dev verbs here; each command below delegates to a Make target.
+
+commands:
+  build-native:
+    run: make build-native
+    description: uv lock + uv sync.
+  run-native:
+    run: make run-native
+    description: Run the FastAPI server with autoreload on port 4200.
+  build-mod:
+    run: make build-mod
+    description: Compile the C# Eco mod (Release).
+  publish-mod:
+    run: make publish-mod
+    description: Publish the mod with its runtime deps under mod/src/bin/Release/.../publish.
+  install-mod:
+    run: make install-mod
+    description: Stage publish output into the live EcoServer's Mods folder.
+  uninstall-mod:
+    run: make uninstall-mod
+    description: Remove EcoReplay from the live EcoServer.
+  restart-eco:
+    run: make restart-eco
+    description: Restart the eco-server systemd service.
+  tail-eco:
+    run: make tail-eco
+    description: Tail the latest eco-server log file.
+  test:
+    run: make test
+    description: Run pytest.
+  lint:
+    run: make lint
+    description: ruff check + format check.
+  format:
+    run: make format
+    description: ruff fixes + format in place.
+
+catalog:
+  kind: Component
+  type: service
+  system: eco
+  owner: kai
+  lifecycle: production
+  description: "Player-action recorder for an Eco server. C# mod writes SQLite, FastAPI web app renders a filterable HTMX/Tailwind UI."
