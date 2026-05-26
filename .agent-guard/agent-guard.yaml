@@ -1,0 +1,11 @@
+commands: {}
+
+catalog:
+  kind: Component
+  type: tool
+  system: eco
+  owner: kai
+  lifecycle: experimental
+  dependsOn: []
+  providesApis: []
+  description: "Player-action recorder for Eco servers (clean-room alternative to Chronicler), plus browser UI."
