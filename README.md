@@ -47,5 +47,9 @@ Every `GameAction` Eco fires through `ActionUtil.ActionPerformed`. The recorder 
 
 ## See also
 
+- [AGENTS.md](AGENTS.md) — per-repo agent operating rules.
+- [docs/FEATURES.md](docs/FEATURES.md) — flat inventory of what ships today.
+- [.coily/coily.yaml](.coily/coily.yaml) — allowlisted dev commands.
 - [`mod/src/EcoReplay.csproj`](mod/src/EcoReplay.csproj) — mod targets net10.0, Eco.ReferenceAssemblies 0.13-beta.
-- [`docs/`](docs/) — design notes.
+
+Cross-reference convention from [coilysiren/agentic-os#59](https://github.com/coilysiren/agentic-os/issues/59).
