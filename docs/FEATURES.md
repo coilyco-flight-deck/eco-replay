@@ -26,4 +26,4 @@ Flat inventory of what eco-replay ships today.
 - [AGENTS.md](../AGENTS.md) - per-repo agent operating rules.
 - [.coily/coily.yaml](../.coily/coily.yaml) - allowlisted dev commands.
 
-Cross-reference convention from [coilysiren/agentic-os#59](https://github.com/coilysiren/agentic-os/issues/59).
+Cross-reference convention from [coilysiren/agentic-os#59](https://github.com/coilyco-flight-deck/agentic-os/issues/59).

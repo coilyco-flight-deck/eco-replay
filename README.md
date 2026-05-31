@@ -52,4 +52,4 @@ Every `GameAction` Eco fires through `ActionUtil.ActionPerformed`. The recorder 
 - [.coily/coily.yaml](.coily/coily.yaml) — allowlisted dev commands.
 - [`mod/src/EcoReplay.csproj`](mod/src/EcoReplay.csproj) — mod targets net10.0, Eco.ReferenceAssemblies 0.13-beta.
 
-Cross-reference convention from [coilysiren/agentic-os#59](https://github.com/coilysiren/agentic-os/issues/59).
+Cross-reference convention from [coilysiren/agentic-os#59](https://github.com/coilyco-flight-deck/agentic-os/issues/59).
