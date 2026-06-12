@@ -7,10 +7,10 @@ commands:
     description: uv lock + uv sync.
   run-native:
     run: make run-native
-    description: Run the FastAPI server with autoreload on port 4200.
+    description: Run the FastAPI server with autoreload.
   build-mod:
     run: make build-mod
-    description: Compile the C# Eco mod (Release).
+    description: Compile the C# mod (debug-ish, just for type-check).
   publish-mod:
     run: make publish-mod
     description: Publish the mod with its runtime deps under mod/src/bin/Release/.../publish.
